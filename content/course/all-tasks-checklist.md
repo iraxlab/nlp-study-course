@@ -233,3 +233,124 @@
 
 <label class='task'><input type='checkbox'> <span>With clients: ask what the emotion has cost them and how committed they are; <b>Only proceed with a yes</b> to the ecology question; keep them dissociated.</span></label>
 <label class='task'><input type='checkbox'> <span>Afterwards: <b>Drink water, sleep well</b>, limit screens, meditate or journal, and let anything that bubbles up be released.</span></label>
+
+### Ch 33 · NLP Techniques A–Z
+
+<label class='task'><input type='checkbox'> <span>Read through the A–Z and <b>Tick the techniques you already know</b>; mark three you want to learn next.</span></label>
+<label class='task'><input type='checkbox'> <span>For each technique with a chapter number, <b>Explain it in one sentence</b> without looking.</span></label>
+<label class='task'><input type='checkbox'> <span>Pick one summary-only technique (Disney Strategy, Perceptual Positions or the New Behaviour Generator) and <b>Try it on a real situation this week</b>.</span></label>
+
+### Ch 34 · Association & Dissociation
+
+<label class='task'><input type='checkbox'> <span>Recall a <b>Happy memory associated</b> (through your own eyes), then dissociated (see yourself in it). Write down how the feelings differ.</span></label>
+<label class='task'><input type='checkbox'> <span>Do the same with a <b>Mildly unpleasant memory</b>: dissociate and notice the distance it gives you.</span></label>
+<label class='task'><input type='checkbox'> <span>For one day, notice when you're associated or dissociated in everyday moments.</span></label>
+
+### Ch 35 · Identity Change: Ideal Self
+
+<label class='task'><input type='checkbox'> <span>Write down <b>5 qualities</b> your Ideal Self has (for example peace, persistence, joy, courage, authenticity).</span></label>
+<label class='task'><input type='checkbox'> <span>Build your <b>Ideal Self image</b> using all six rules: dissociated, no behaviour, no context, values-based, irresistible, checked for objections.</span></label>
+<label class='task'><input type='checkbox'> <span>Tune it with the <b>Submodality dials</b> until you feel a strong pull towards it.</span></label>
+<label class='task'><input type='checkbox'> <span>Create <b>Three future examples</b> of your Ideal Self handling situations where you used to struggle.</span></label>
+
+### Ch 36 · Neurological Level Alignment
+
+<label class='task'><input type='checkbox'> <span>Choose a <b>Challenging situation</b> and walk the six levels physically, backwards then forwards, ideally with a partner reading the steps.</span></label>
+<label class='task'><input type='checkbox'> <span>Write down your <b>Identity metaphor</b> and your <b>Beyond-identity metaphor</b>.</span></label>
+<label class='task'><input type='checkbox'> <span>Afterwards, note what changed in how you see the original situation.</span></label>
+
+### Ch 37 · Breaking Compulsions
+
+<label class='task'><input type='checkbox'> <span>Pick a mild habit and <b>Find its visual trigger</b>: rewind, point of no return, what you see.</span></label>
+<label class='task'><input type='checkbox'> <span>Run the <b>Swish 5–10 times</b> with your Ideal Self image, clearing the screen between each one. Test it.</span></label>
+<label class='task'><input type='checkbox'> <span>Run a <b>Six-step reframe</b> on a habit that gives you something (comfort, a break): find the intention and three new choices.</span></label>
+<label class='task'><input type='checkbox'> <span>Write an <b>Implementation intention</b> for the same habit: "If I see ___, then I will ___."</span></label>
+
+### Ch 38 · Guided Meditations
+
+<label class='task'><input type='checkbox'> <span><b>Record yourself</b> reading Meditation 1 slowly, with pauses, and listen to it once this week.</span></label>
+<label class='task'><input type='checkbox'> <span>Do the <b>Ideal Self meditation</b> and journal what you noticed afterwards.</span></label>
+<label class='task'><input type='checkbox'> <span>Use the <b>5-4-3-2-1 senses exercise</b> the next time you feel stressed.</span></label>
+
+### Ch 39 · What the Science Says
+
+<label class='task'><input type='checkbox'> <span>Write a <b>Two-sentence honest description</b> of NLP you'd be comfortable giving a sceptical client.</span></label>
+<label class='task'><input type='checkbox'> <span>For three techniques you use, <b>Name the evidence-based relative</b> from the table.</span></label>
+<label class='task'><input type='checkbox'> <span>Read one of the sources listed at the end of the chapter.</span></label>
+
+### Ch 40 · Foundations of Transformational Coaching
+
+<label class='task'><input type='checkbox'> <span>Pick <b>one negative emotional pattern</b> you want to change. Journal its trigger, the meaning you give it, the emotion and the behaviour.</span></label>
+<label class='task'><input type='checkbox'> <span>Name <b>one high performance state</b> you want more often, and write down <b>three situations</b> where you'll practise shifting into it.</span></label>
+<label class='task'><input type='checkbox'> <span>Answer the reflection questions: Which state do you default to under stress? Which three behavioural patterns do you recognise in yourself? What meaning do you usually give setbacks? How would your results change if those patterns changed?</span></label>
+<label class='task'><input type='checkbox'> <span>For one habit you dislike, write down its <b>secondary gain</b>: what does it give you?</span></label>
+
+### Ch 41 · Values &amp; the Levels of Transformation
+
+<label class='task'><input type='checkbox'> <span>Write down your <b>top five values</b>: the feelings you most want to have, or avoid, consistently.</span></label>
+<label class='task'><input type='checkbox'> <span>Run the <b>six-step elicitation</b> on yourself for one life area, and rank the results.</span></label>
+<label class='task'><input type='checkbox'> <span>Find one <b>values conflict</b> in your life and write how both values could be met at the same time.</span></label>
+<label class='task'><input type='checkbox'> <span>Answer: which of your values support your goals? Which one would you need to raise to transform your life?</span></label>
+<label class='task'><input type='checkbox'> <span>Practise the elicitation with a partner, listening only for the emotionally charged words.</span></label>
+
+### Ch 42 · Habits, Routines &amp; Rituals
+
+<label class='task'><input type='checkbox'> <span>Do the <b>green line / red line</b> exercise: list 8–10 daily habits and mark each green or red.</span></label>
+<label class='task'><input type='checkbox'> <span>Map one unwanted habit's <b>loop</b>: cue, craving, response, reward. Then design a <b>detour</b> that meets the same need.</span></label>
+<label class='task'><input type='checkbox'> <span>Write the <b>identity statement</b> you need for that change ("I am someone who...").</span></label>
+<label class='task'><input type='checkbox'> <span>Design a <b>morning and an evening routine</b>, and one <b>ritual</b> for a key moment in your day.</span></label>
+<label class='task'><input type='checkbox'> <span>Make <b>one environment change</b> today that removes friction from a habit you want.</span></label>
+<label class='task'><input type='checkbox'> <span>Write three <b>habit stacks</b> and track them for 30 days.</span></label>
+
+### Ch 43 · Working with Limiting Beliefs
+
+<label class='task'><input type='checkbox'> <span>Do the <b>boundary exercise</b> with your 12-month income and note where your mind says no.</span></label>
+<label class='task'><input type='checkbox'> <span>Write the limiting beliefs your <b>family and friends</b> seem to hold about money, time, work, health and love. Tick the ones you share.</span></label>
+<label class='task'><input type='checkbox'> <span>Fill in the <b>cost table</b> for all five life areas.</span></label>
+<label class='task'><input type='checkbox'> <span>Write your <b>Power 100</b>. Don't stop before 100.</span></label>
+<label class='task'><input type='checkbox'> <span>Map your biggest limiting belief and an empowering belief side by side.</span></label>
+<label class='task'><input type='checkbox'> <span>Run the <b>five-step change</b> on one low-stakes belief, then condition the new belief daily for 30 days.</span></label>
+
+### Ch 44 · Emotional Awareness &amp; Focus
+
+<label class='task'><input type='checkbox'> <span>Write down <b>ten emotions</b> you felt today, positive and negative, and the trigger for each.</span></label>
+<label class='task'><input type='checkbox'> <span>Run the <b>hourly emotional log</b> for one week.</span></label>
+<label class='task'><input type='checkbox'> <span>Rewrite one "I'm a ___ person" statement as "I'm skilled at feeling ___".</span></label>
+<label class='task'><input type='checkbox'> <span>Fill in the <b>cost of negative emotions</b> table.</span></label>
+<label class='task'><input type='checkbox'> <span>Do the <b>three focus steps</b>: ask a friend, choose your four, set your phone screensaver.</span></label>
+<label class='task'><input type='checkbox'> <span>Do the <b>widen your lens</b> exercise with one experience from this week.</span></label>
+
+### Ch 45 · Life Audit &amp; Compelling Vision
+
+<label class='task'><input type='checkbox'> <span>Score all <b>five life areas</b> out of 100 and answer the questions for each.</span></label>
+<label class='task'><input type='checkbox'> <span>For each area, write where you'll be in <b>one, three and ten years</b> if nothing changes.</span></label>
+<label class='task'><input type='checkbox'> <span>Write your <b>perfect day</b> ten years from now.</span></label>
+<label class='task'><input type='checkbox'> <span>Write your <b>dream life</b> goals in the three areas: growth, contribution, experiences.</span></label>
+<label class='task'><input type='checkbox'> <span>Write your <b>future blueprint</b>: "It is now [date], and I am... I have... I feel... I experience..."</span></label>
+<label class='task'><input type='checkbox'> <span>Pick the one "stuck" belief from the table you resisted most and write why.</span></label>
+
+### Ch 46 · Strategy, Mentors &amp; Your Action Map
+
+<label class='task'><input type='checkbox'> <span>Look at your last <b>90 days</b> of spending, calendar, food and mood. What strategy are you really running?</span></label>
+<label class='task'><input type='checkbox'> <span>Decide whether you've been a <b>dabbler, stress-achiever or master</b> in your top goal area.</span></label>
+<label class='task'><input type='checkbox'> <span>Pick the objection from the table you use most and write your answer to it.</span></label>
+<label class='task'><input type='checkbox'> <span>Complete all <b>seven steps</b> of your action map.</span></label>
+<label class='task'><input type='checkbox'> <span>Write the names of the <b>five people</b> in your tribe, and one guide you'll contact this month.</span></label>
+<label class='task'><input type='checkbox'> <span>Write and say your <b>commitment statement</b>.</span></label>
+
+### Ch 47 · Building a Coaching Business
+
+<label class='task'><input type='checkbox'> <span>Write your <b>target market</b> sentence: specific person, specific problem, specific transformation.</span></label>
+<label class='task'><input type='checkbox'> <span>Outline your <b>signature offer</b>: outcome, milestones, tools, support, timeframe, emotional value.</span></label>
+<label class='task'><input type='checkbox'> <span>List three types of <b>content</b> you'll share consistently.</span></label>
+<label class='task'><input type='checkbox'> <span>Write the <b>state</b> you need for sales conversations, and install an anchor for it.</span></label>
+<label class='task'><input type='checkbox'> <span>Pick the one part of your business that needs the most work right now, and one action for this week.</span></label>
+
+### Ch 48 · Creating a Compelling Future
+
+<label class='task'><input type='checkbox'> <span>Write <b>who you're becoming</b> over the next year, in present-tense identity statements. Say them out loud.</span></label>
+<label class='task'><input type='checkbox'> <span>Write one <b>BOLD goal</b> for the next 90 days and check it against all four letters.</span></label>
+<label class='task'><input type='checkbox'> <span>Write your <b>purpose</b>: who your work serves and what it changes.</span></label>
+<label class='task'><input type='checkbox'> <span>Do the <b>seven-step future pace</b> and anchor the state. Repeat daily for 30 days.</span></label>
+<label class='task'><input type='checkbox'> <span>Design your daily rituals: morning routine, emotional practice, anchoring, journalling, planning.</span></label>
+<label class='task'><input type='checkbox'> <span>Choose the <b>path</b> you'll follow next, based on your values and vision.</span></label>

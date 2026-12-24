@@ -45,20 +45,27 @@
     document.title = manifest.title;
     var cards = manifest.modules.map(function (m) {
       var first = m.pages[0];
-      return '<a class="card" href="#' + first.id + '"><h3>' + m.title + "</h3><p>" + m.pages.length + " page" + (m.pages.length > 1 ? "s" : "") + " · starts with " + first.title.replace(/^\d+\.\s*/, "") + "</p></a>";
+      return '<a class="card" href="#' + first.id + '"><h3>' + m.title + "</h3><p>" + m.pages.length + " page" + (m.pages.length > 1 ? "s" : "") + " · starts with " + first.title + "</p></a>";
     }).join("");
     $("#content").innerHTML =
       '<section class="hero"><h1>' + manifest.title + '</h1><p class="subtitle">' + manifest.subtitle + "</p>" +
       "<p>Work through the modules in order, or jump straight to a technique. Every chapter ends with a <b>Key Takeaway</b>, <b>Practice tasks</b> you can tick off, and a <b>Self-test</b> with hidden answers. Your ticks and progress are saved in this browser.</p>" +
-      '<div class="legend"><span style="--c:var(--key);--b:var(--key-bg)">Key Takeaway</span><span style="--c:var(--extra);--b:var(--extra-bg)">Going deeper</span><span style="--c:var(--todo);--b:var(--todo-bg)">Practice tasks</span><span style="--c:var(--exam);--b:var(--exam-bg)">Self-test</span></div>' +
+      '<div class="legend"><span class="key">Key takeaway</span><span class="extra">Going deeper</span><span class="todo">Practice tasks</span><span class="exam">Self-test</span><span class="fact">Fact check</span></div>' +
       '<div class="cards">' + cards + "</div>" +
-      '<p class="subtitle" style="font-size:.9rem">These are study notes, not a substitute for supervised training. Techniques that touch trauma, depression or other mental health conditions belong with a qualified professional.</p></section>';
+      '<p class="note">These are study notes, not a substitute for supervised training. Techniques that touch trauma, depression or other mental health conditions belong with a qualified professional.</p></section>';
     $("#pager").innerHTML = "";
     markCurrent(null);
   }
 
   function enhance(id) {
     var root = $("#content");
+    // Chapter number becomes a small label above the title
+    var h1 = root.querySelector("h1"), m1 = h1 && h1.textContent.match(/^(\d+)\.\s*(.*)$/);
+    if (m1) {
+      h1.textContent = m1[2];
+      var lab = document.createElement("p"); lab.className = "eyebrow"; lab.textContent = "Chapter " + m1[1];
+      h1.parentNode.insertBefore(lab, h1);
+    }
     // Practice-task checkboxes, saved per page
     var key = "nlp-tasks-" + id, saved = store.get(key, {});
     root.querySelectorAll(".task input[type=checkbox]").forEach(function (cb, i) {
@@ -160,7 +167,7 @@
         var t = h.s.t, at = t.toLowerCase().indexOf(terms[0]);
         var snip = (at > 60 ? "…" : "") + t.slice(Math.max(0, at - 60), at + 120) + "…";
         var anchor = h.s.h ? "--" + h.s.h.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") : "";
-        return '<a href="#' + h.s.page.id + anchor + '"><div class="r-title">' + esc(h.s.page.title) + (h.s.h && h.s.h !== h.s.page.title ? " › " + esc(h.s.h) : "") + '</div><div class="r-snip">' + esc(snip).replace(re, "<mark>$1</mark>") + "</div></a>";
+        return '<a href="#' + h.s.page.id + anchor + '"><div class="r-title">' + esc(h.s.page.title) + (h.s.h && h.s.h.replace(/^\d+\.\s*/, "").replace(/&amp;/g, "&") !== h.s.page.title ? " › " + esc(h.s.h) : "") + '</div><div class="r-snip">' + esc(snip).replace(re, "<mark>$1</mark>") + "</div></a>";
       }).join("");
       box.hidden = false;
     });
@@ -170,12 +177,6 @@
   function closeMenu() { $("#sidebar").classList.remove("open"); $("#scrim").hidden = true; }
   $("#menuBtn").addEventListener("click", function () { var o = $("#sidebar").classList.toggle("open"); $("#scrim").hidden = !o; });
   $("#scrim").addEventListener("click", closeMenu);
-  $("#themeBtn").addEventListener("click", function () {
-    var root = document.documentElement;
-    var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark"; store.set("nlp-theme-x", 1);
-    try { localStorage.setItem("nlp-theme", root.dataset.theme); } catch (e) {}
-  });
   var timer;
   $("#search").addEventListener("input", function (e) { clearTimeout(timer); timer = setTimeout(function () { doSearch(e.target.value); }, 150); });
   $("#search").addEventListener("keydown", function (e) {
@@ -190,7 +191,11 @@
   load("content/manifest.json").then(function (t) {
     manifest = JSON.parse(t);
     $("#brand").textContent = manifest.title;
-    manifest.modules.forEach(function (m) { m.pages.forEach(function (p) { pages.push(p); }); });
+    manifest.modules.forEach(function (m) { m.pages.forEach(function (p) {
+      var n = p.title.match(/^(\d+)\.\s*/);
+      p.num = n ? n[1] : ""; p.title = p.title.replace(/^\d+\.\s*/, "");
+      pages.push(p);
+    }); });
     buildSidebar();
     route();
   }).catch(function (e) {

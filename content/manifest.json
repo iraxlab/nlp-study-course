@@ -188,22 +188,102 @@
       ]
     },
     {
+      "title": "Techniques Library & Extras",
+      "pages": [
+        {
+          "id": "ch33",
+          "title": "33. NLP Techniques A–Z",
+          "file": "content/course/ch33.md"
+        },
+        {
+          "id": "ch34",
+          "title": "34. Association & Dissociation",
+          "file": "content/course/ch34.md"
+        },
+        {
+          "id": "ch35",
+          "title": "35. Identity Change: The Ideal Self & Self-Concept Model",
+          "file": "content/course/ch35.md"
+        },
+        {
+          "id": "ch36",
+          "title": "36. Neurological Level Alignment",
+          "file": "content/course/ch36.md"
+        },
+        {
+          "id": "ch37",
+          "title": "37. Breaking Compulsions: Swish, Six-Step Reframe & Mapping Across",
+          "file": "content/course/ch37.md"
+        },
+        {
+          "id": "ch38",
+          "title": "38. Guided Meditations",
+          "file": "content/course/ch38.md"
+        },
+        {
+          "id": "ch39",
+          "title": "39. What the Science Says",
+          "file": "content/course/ch39.md"
+        }
+      ]
+    },
+    {
+      "title": "Coaching Practice & Life Design",
+      "pages": [
+        {
+          "id": "ch40",
+          "title": "40. Foundations of Transformational Coaching",
+          "file": "content/course/ch40.md"
+        },
+        {
+          "id": "ch41",
+          "title": "41. Values & the Levels of Transformation",
+          "file": "content/course/ch41.md"
+        },
+        {
+          "id": "ch42",
+          "title": "42. Habits, Routines & Rituals",
+          "file": "content/course/ch42.md"
+        },
+        {
+          "id": "ch43",
+          "title": "43. Working with Limiting Beliefs",
+          "file": "content/course/ch43.md"
+        },
+        {
+          "id": "ch44",
+          "title": "44. Emotional Awareness & Focus",
+          "file": "content/course/ch44.md"
+        },
+        {
+          "id": "ch45",
+          "title": "45. Life Audit & Compelling Vision",
+          "file": "content/course/ch45.md"
+        },
+        {
+          "id": "ch46",
+          "title": "46. Strategy, Mentors & Your Action Map",
+          "file": "content/course/ch46.md"
+        },
+        {
+          "id": "ch47",
+          "title": "47. Building a Coaching Business",
+          "file": "content/course/ch47.md"
+        },
+        {
+          "id": "ch48",
+          "title": "48. Creating a Compelling Future",
+          "file": "content/course/ch48.md"
+        }
+      ]
+    },
+    {
       "title": "PDF Library",
       "pages": [
         {
           "id": "pdfs",
           "title": "Course PDFs",
           "file": "content/pdfs/library.md"
-        }
-      ]
-    },
-    {
-      "title": "My Notes",
-      "pages": [
-        {
-          "id": "my-notes",
-          "title": "How to add your own notes",
-          "file": "content/my-notes/how-to-add-notes.md"
         }
       ]
     },
@@ -224,6 +304,11 @@
           "id": "glossary",
           "title": "Glossary",
           "file": "content/course/glossary.md"
+        },
+        {
+          "id": "my-notes",
+          "title": "How to add your own notes",
+          "file": "content/my-notes/how-to-add-notes.md"
         }
       ]
     }

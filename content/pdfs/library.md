@@ -5,7 +5,6 @@
 ## Workbook
 
 <div class='pdf-list'>
-<a class='pdf-card' href='pdfs/manual-full.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>NLP Manual: full workbook</b><span class='pdf-meta'>119 pages · all five sections, scripts and worksheets</span><span class='pdf-ch'>Notes: Ch 1–32</span></span></a>
 <a class='pdf-card' href='pdfs/manual-part-1-foundations-and-communication.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>NLP Manual, part 1: Foundations & Communication</b><span class='pdf-meta'>75 pages · workbook pages 1–75</span><span class='pdf-ch'>Notes: Ch 1–19</span></span></a>
 <a class='pdf-card' href='pdfs/manual-part-2-emotional-behaviour-belief.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>NLP Manual, part 2: Emotional, Behavioural & Belief Change</b><span class='pdf-meta'>44 pages · workbook pages 76–119</span><span class='pdf-ch'>Notes: Ch 20–32</span></span></a>
 </div>
@@ -40,6 +39,12 @@
 <a class='pdf-card' href='pdfs/belief-change.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>Belief Change</b><span class='pdf-meta'>6 pages · scripts part 1 and 2 with submodality checklists</span><span class='pdf-ch'>Notes: Ch 29</span></span></a>
 <a class='pdf-card' href='pdfs/parts-integration.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>Parts Integration</b><span class='pdf-meta'>6 pages · the full script</span><span class='pdf-ch'>Notes: Ch 31</span></span></a>
 <a class='pdf-card' href='pdfs/emotional-release-technique.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>Emotional Release Technique</b><span class='pdf-meta'>7 pages · ERT parts 1 and 2</span><span class='pdf-ch'>Notes: Ch 32</span></span></a>
+</div>
+
+## Techniques Library &amp; Extras
+
+<div class='pdf-list'>
+<a class='pdf-card' href='pdfs/nlp-techniques.pdf' target='_blank' rel='noopener'><span class='pdf-icon'>PDF</span><span class='pdf-body'><b>NLP Techniques</b><span class='pdf-meta'>20 pages · A–Z of almost 90 techniques, identity change, neurological levels, compulsions, two meditations, the science</span><span class='pdf-ch'>Notes: Ch 33–39</span></span></a>
 </div>
 
 <div class='box fact'><div class='box-title'>Add your own PDFs</div><p>Put the file in the <code>pdfs</code> folder, then copy one of the cards above in <code>content/pdfs/library.md</code> and change the file name and title.</p></div>

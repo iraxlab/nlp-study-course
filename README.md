@@ -1,72 +1,45 @@
 # NLP Study Course
 
-Practitioner-level study notes on Neuro-Linguistic Programming. It covers frames and principles, communication, emotional mastery, behavioural change and belief change. Each chapter has key takeaways, scripts, practice tasks you can tick off, and a self-test.
+A study course on NLP and coaching, set out as a static website: 48 chapters, practice tasks, a glossary, a quick-revision sheet and a PDF library. No build step and nothing to install.
 
-It's a plain static website: HTML, CSS, a little JavaScript, and one Markdown file per page. There's no build step and nothing to install.
+## Run it on your computer
 
-## Put it on GitHub Pages
+The pages load their content with `fetch`, so the site needs to be served, not double-clicked. From this folder, run:
 
-1. Create a new repository on GitHub, for example `nlp-study-course`.
-2. Upload everything in this folder, including the hidden `.nojekyll` file. You can drag and drop the files on the repo page, or use git:
-   ```bash
-   git init
-   git add .
-   git commit -m "NLP study course"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/nlp-study-course.git
-   git push -u origin main
-   ```
-3. In the repo, go to **Settings → Pages**. Under *Build and deployment*, set **Source: Deploy from a branch**, pick the **main** branch and the **/ (root)** folder, then click **Save**.
-4. After a minute the site is live at `https://YOUR-USERNAME.github.io/nlp-study-course/`.
-
-## Preview it on your computer
-
-Browsers block the page files when you just double-click `index.html`, so run a tiny local server from this folder:
-
-```bash
+```
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>.
+Then open http://localhost:8000 in your browser.
 
-## Add more knowledge
+## Put it on GitHub Pages
 
-1. Copy `content/my-notes/_template.md` to a new file, such as `content/my-notes/timeline-therapy.md`, and write your notes in Markdown.
-2. Add the page to `content/manifest.json`, under an existing module or in a new one:
-   ```json
-   { "id": "timeline-therapy", "title": "Timeline Therapy", "file": "content/my-notes/timeline-therapy.md" }
-   ```
-3. Commit and push.
+1. Upload the contents of this folder to a GitHub repository. Put the files at the top level of the repository, not inside a subfolder.
+2. Go to **Settings → Pages → Build and deployment** and choose **Deploy from a branch**.
+3. Pick the `main` branch and the `/ (root)` folder, then click **Save**.
+4. After a minute or two the site is live at `https://<your-username>.github.io/<repo-name>/`.
 
-New pages show up in the menu and in search automatically. The site's own page **My Notes → How to add your own notes** shows the coloured boxes, tick-box tasks and self-test questions you can copy.
+The `.nojekyll` file tells GitHub Pages to serve every file as it is. Keep it.
 
-## The PDF Library
-
-The menu has a **PDF Library** page that links to the original course PDFs in the `pdfs/` folder: the full workbook (also split into two parts) and the slides for each technique.
-
-These PDFs are the course's own material and include its branding and trainer details. Keep the repository **private** so you're not republishing paid course content. GitHub Pages works on private repositories with a paid plan (GitHub Pro or Team). On a free account, either leave the `pdfs/` folder out of a public repo or keep the whole site private and preview it locally.
+**File sizes.** The largest file is about 10 MB, which is below GitHub's 25 MB limit for uploads in the browser and its 100 MB limit for files in a repository.
 
 ## Folder layout
 
-```
-index.html                 the site shell
-assets/style.css           look and feel (light and dark mode)
-assets/app.js              menu, search, progress, tick boxes
-content/manifest.json      the menu: modules and pages, in order
-content/course/            the 32 course chapters plus reference pages
-content/my-notes/          your own pages and the template
-content/pdfs/library.md    the PDF Library page
-pdfs/                      the course PDFs
-```
+| Path | What it holds |
+|---|---|
+| `index.html` | The page shell |
+| `assets/style.css` | Brand styling (IRA X LAB visuals) |
+| `assets/app.js` | Menu, search, progress tracking and page loading |
+| `content/manifest.json` | The menu: sections and their pages, in order |
+| `content/course/` | One Markdown file per chapter, plus the glossary, the task checklist and the revision sheet |
+| `content/pdfs/library.md` | The PDF Library page |
+| `content/my-notes/` | A template and a how-to for adding your own notes |
+| `pdfs/` | The PDF files that the library links to |
 
-## Features
+## Add or edit content
 
-- Menu by module, with previous/next buttons
-- Search across every page (press `/` to jump to the search box)
-- Practice-task tick boxes and a "Mark as studied" button. Progress is saved in your browser.
-- Self-test answers hidden behind **Show answer**
-- Light and dark mode, works on phones, prints cleanly
+- **Edit a chapter:** open its file in `content/course/` and change the text. It's Markdown, with some HTML for the boxes and tasks.
+- **Add a page:** create a new `.md` file, then add an entry for it to `content/manifest.json` under the right section, with an `id`, a `title` and a `file` path.
+- There's a step-by-step guide in `content/my-notes/how-to-add-notes.md`.
 
-## Note
-
-These are study notes, not a replacement for supervised training. Techniques that touch trauma, depression, PTSD, eating disorders or other mental health conditions belong with a qualified professional.
+The "studied" marks and task ticks are saved in each visitor's own browser. Nothing is sent anywhere.
